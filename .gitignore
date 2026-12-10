@@ -1,0 +1,9 @@
+metabase.jar
+metabase.db*
+plugins/
+java21/
+*.jar
+__pycache__/
+*.pyc
+.venv/
+*.duckdb.wal
