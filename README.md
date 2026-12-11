@@ -6,17 +6,16 @@ An end-to-end analytics project built **without admin rights**, using only free,
 
 ## Dashboard preview
 
-![Sales Performance Dashboard](dashboard/dashboard_screenshot.png)
+![Sales Performance Dashboard](dashboard_screenshot.png)
 
-Full exported dashboard (PDF): [dashboard/sales_dashboard.pdf](dashboard/sales_dashboard.pdf)
-
+Full exported dashboard (PDF): [sales_dashboard.pdf](sales_dashboard.pdf)
 ## What this project shows
 
 - Designing a small relational database (customers, orders, order_items, products)
 - Writing classic analytical SQL: joins, CTEs, window functions (`LAG`, `RANK`, `ROW_NUMBER`, running totals), `CASE WHEN`, anti-joins
 - Building an interactive BI dashboard with KPI cards, charts and filters
-- Exploratory data analysis, feature engineering (RFM) and scaling in Python
-- Customer segmentation with KMeans clustering (scikit-learn)
+- Exploratory data analysis, feature engineering (RFM) and scaling in 
+- Customer segmentation with KMeans clustering (scikit-learn)Python
 
 ## Key insights
 
@@ -32,7 +31,7 @@ Full exported dashboard (PDF): [dashboard/sales_dashboard.pdf](dashboard/sales_d
 
 | Monthly revenue | Customer segments |
 |---|---|
-| ![Monthly revenue](outputs/monthly_revenue.png) | ![Customer segments](outputs/customer_segments.png) |
+| ![Monthly revenue](monthly_revenue.png) | ![Customer segments](customer_segments.png) |
 
 ## Tech stack
 
